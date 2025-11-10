@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Ulang Tahun, SURI MAHKOTA 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #ffd6e8, #ffeef7, #ffffff);
+    color: #4b004b;
+    overflow-x: hidden;
+  }
+  section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1.5s ease;
+  }
+  section.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  h1 {
+    font-size: 2.2em;
+    color: #ff4b7d;
+  }
+  p {
+    font-size: 1.1em;
+    max-width: 650px;
+    line-height: 1.7;
+  }
+  .love {
+    font-size: 2rem;
+    color: #ff6b81;
+    animation: heartBeat 1.2s infinite;
+  }
+  @keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  button {
+    background-color: #ff6b81;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+  button:hover {
+    background-color: #ff4b7d;
+  }
+  footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9em;
+    color: #7a006b;
+  }
+</style>
+</head>
+<body>
+
+<!-- Musik (kamu bisa ganti link-nya sendiri) -->
+<audio id="bgMusic" autoplay loop>
+  <!-- Ganti src di bawah ini dengan link lagu Viva La Vida-mu -->
+  <source src="VIVA_LA_VIDA_LINK_MU.mp3" type="audio/mpeg">
+</audio>
+
+<section id="s1">
+  <h1>Selamat Ulang Tahun 💖</h1>
+  <h2>SURI MAHKOTA</h2>
+  <p>Hari ini adalah hari istimewa, hari di mana dunia diberkahi dengan kehadiranmu 🥰</p>
+</section>
+
+<section id="s2">
+  <p>Kamu adalah cahaya kecil yang selalu membuat segalanya tampak lebih indah 🌷</p>
+  <p>Semoga setiap langkahmu penuh cinta, tawa, dan kebahagiaan.</p>
+</section>
+
+<section id="s3">
+  <p>Setiap detik bersamamu adalah hadiah terbaik. Terima kasih sudah jadi seseorang yang begitu berarti 💞</p>
+</section>
+
+<section id="s4">
+  <h2>💌 Pesan Untukmu 💌</h2>
+  <p style="white-space: pre-line; text-align: left; max-width: 700px; background: rgba(255,255,255,0.5); padding: 20px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+HAPPY BIRTHDAY SAYANGKUU
+Wahhh wahhh...
+Ini hari menetas sayang ya...
+semoga dengan bertambahnya usiamu, semakin sempurna juga imanmu, rajin ibadahnya, selalu diberi kesehatan sama yang Mahakuasa, panjang umur, selalu bahagia, berbakti terus sama orang tua, serta segala doa dan cita-cita yang kamu inginkan bisa terwujud dan dimudahkan dalam segala urusan. Aamiin
+
+yeyeyy sekarang kamuu ulang tahun sayangg, sekarang kamu semakin dewasa yang dimana kamuu pasti tauu yangg terbaikk maupunn yangg gakk buatt dirii kamuu, haruss lebihh dewasaa Darii sebelumnyaaaa yaaa, jangan pernahh capee buatt perbaikii dirii jadii lebihh baikk lagii.
+
+semangat teruss buatt kejarr semuaa keinginann kamuu, kamuu pastii bisaa sayangg, jangann pernahh takutt gagall yaa, akuu selaluu dukungg kamuu dan supporttt kamuu sayangg, jangann capee yaa sayangg!! semangatt teruss akuu akann selaluu adaa disampingg kamuu, selaluu rendahh hatii, jadii anakk baikk yaa sayangg, selaluu sayangg samaa keluarga yaa, jangann lupaa untukk selaluu bersyukurrr yaa byy, semogaa apapunn yangg kamuu lakukan hatii inii dan harii berikutnyaaa selaluu diberii kelancarann sertaa keselamatann, Aamiin.
+
+maaff gabisaa selaluu adaaa disampingg kamuu, walaupunnn terhalangg jarakk, akuu selaluu berdoa agar kamuu dalamm lindungannn Allah, semogaa akuu bisaa nemeninnn kamuu di ulangg tahunn yangg akann datangg ditahunn berikutnyaa yaa sayangg aamiin.
+
+lopyuuuu sayangggkuuu, cintaakuuu, manisskuuu, duniaakuu, sehatt selaluu yaa sayangg, panjangg umurr Dann selaluu samaa akuu yaa sayangg
+happy birthday sayangg 💖
+  </p>
+</section>
+
+<section id="s5">
+  <div class="love">💖💖💖</div>
+  <p>Dengan sepenuh hati,</p>
+  <h3><i>Dari seseorang yang selalu mencintaimu 💕</i></h3>
+  <button onclick="replay()">Putar Ulang Animasi</button>
+</section>
+
+<footer>© 2025 Diki Ardiansyah untuk SURI MAHKOTA 💞</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+function revealSections() {
+  const triggerBottom = window.innerHeight * 0.85;
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if (top < triggerBottom) sec.classList.add("show");
+  });
+}
+
+window.addEventListener("scroll", revealSections);
+window.addEventListener("load", revealSections);
+
+function replay() {
+  window.scrollTo({top:0, behavior:'smooth'});
+  sections.forEach(sec => sec.classList.remove("show"));
+  setTimeout(revealSections, 1000);
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Ulang Tahun, SURI MAHKOTA 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #ffd6e8, #ffeef7, #ffffff);
+    color: #4b004b;
+    overflow-x: hidden;
+  }
+  section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1.5s ease;
+  }
+  section.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  h1 {
+    font-size: 2.2em;
+    color: #ff4b7d;
+  }
+  p {
+    font-size: 1.1em;
+    max-width: 650px;
+    line-height: 1.7;
+  }
+  .love {
+    font-size: 2rem;
+    color: #ff6b81;
+    animation: heartBeat 1.2s infinite;
+  }
+  @keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  button {
+    background-color: #ff6b81;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+  }
+  button:hover {
+    background-color: #ff4b7d;
+  }
+  footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9em;
+    color: #7a006b;
+  }
+</style>
+</head>
+<body>
+
+<!-- Musik (kamu bisa ganti link-nya sendiri) -->
+<audio id="bgMusic" autoplay loop>
+  <!-- Ganti src di bawah ini dengan link lagu Viva La Vida-mu -->
+  <source src="VIVA_LA_VIDA_LINK_MU.mp3" type="audio/mpeg">
+</audio>
+
+<section id="s1">
+  <h1>Selamat Ulang Tahun 💖</h1>
+  <h2>SURI MAHKOTA</h2>
+  <p>Hari ini adalah hari istimewa, hari di mana dunia diberkahi dengan kehadiranmu 🥰</p>
+</section>
+
+<section id="s2">
+  <p>Kamu adalah cahaya kecil yang selalu membuat segalanya tampak lebih indah 🌷</p>
+  <p>Semoga setiap langkahmu penuh cinta, tawa, dan kebahagiaan.</p>
+</section>
+
+<section id="s3">
+  <p>Setiap detik bersamamu adalah hadiah terbaik. Terima kasih sudah jadi seseorang yang begitu berarti 💞</p>
+</section>
+
+<section id="s4">
+  <h2>💌 Pesan Untukmu 💌</h2>
+  <p style="white-space: pre-line; text-align: left; max-width: 700px; background: rgba(255,255,255,0.5); padding: 20px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+HAPPY BIRTHDAY SAYANGKUU
+Wahhh wahhh...
+Ini hari menetas sayang ya...
+semoga dengan bertambahnya usiamu, semakin sempurna juga imanmu, rajin ibadahnya, selalu diberi kesehatan sama yang Mahakuasa, panjang umur, selalu bahagia, berbakti terus sama orang tua, serta segala doa dan cita-cita yang kamu inginkan bisa terwujud dan dimudahkan dalam segala urusan. Aamiin
+
+yeyeyy sekarang kamuu ulang tahun sayangg, sekarang kamu semakin dewasa yang dimana kamuu pasti tauu yangg terbaikk maupunn yangg gakk buatt dirii kamuu, haruss lebihh dewasaa Darii sebelumnyaaaa yaaa, jangan pernahh capee buatt perbaikii dirii jadii lebihh baikk lagii.
+
+semangat teruss buatt kejarr semuaa keinginann kamuu, kamuu pastii bisaa sayangg, jangann pernahh takutt gagall yaa, akuu selaluu dukungg kamuu dan supporttt kamuu sayangg, jangann capee yaa sayangg!! semangatt teruss akuu akann selaluu adaa disampingg kamuu, selaluu rendahh hatii, jadii anakk baikk yaa sayangg, selaluu sayangg samaa keluarga yaa, jangann lupaa untukk selaluu bersyukurrr yaa byy, semogaa apapunn yangg kamuu lakukan hatii inii dan harii berikutnyaaa selaluu diberii kelancarann sertaa keselamatann, Aamiin.
+
+maaff gabisaa selaluu adaaa disampingg kamuu, walaupunnn terhalangg jarakk, akuu selaluu berdoa agar kamuu dalamm lindungannn Allah, semogaa akuu bisaa nemeninnn kamuu di ulangg tahunn yangg akann datangg ditahunn berikutnyaa yaa sayangg aamiin.
+
+lopyuuuu sayangggkuuu, cintaakuuu, manisskuuu, duniaakuu, sehatt selaluu yaa sayangg, panjangg umurr Dann selaluu samaa akuu yaa sayangg
+happy birthday sayangg 💖
+  </p>
+</section>
+
+<section id="s5">
+  <div class="love">💖💖💖</div>
+  <p>Dengan sepenuh hati,</p>
+  <h3><i>Dari seseorang yang selalu mencintaimu 💕</i></h3>
+  <button onclick="replay()">Putar Ulang Animasi</button>
+</section>
+
+<footer>© 2025 Diki Ardiansyah untuk SURI MAHKOTA 💞</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+function revealSections() {
+  const triggerBottom = window.innerHeight * 0.85;
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if (top < triggerBottom) sec.classList.add("show");
+  });
+}
+
+window.addEventListener("scroll", revealSections);
+window.addEventListener("load", revealSections);
+
+function replay() {
+  window.scrollTo({top:0, behavior:'smooth'});
+  sections.forEach(sec => sec.classList.remove("show"));
+  setTimeout(revealSections, 1000);
+}
+</script>
+
+</body>
+</html>
